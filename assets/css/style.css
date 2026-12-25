@@ -501,6 +501,10 @@ body #main {
   width: 46%;
   height: auto;
 }
+.jr-page .jr-gr-icon svg {
+  width: 42px;
+  height: 42px;
+}
 .jr-page .jr-gr-item h3 {
   margin: 0 0 12px;
   font-family: 'Quicksand', sans-serif;
@@ -690,6 +694,7 @@ body #main {
   align-items: center;
   justify-content: center;
   margin: 0;
+  padding: 16px;
   background: var(--navy);
   color: var(--yellow);
   font-size: clamp(18px, 1.46vw, 28px);
@@ -712,6 +717,28 @@ body #main {
   margin: 0;
   padding-top: clamp(18px, 1.46vw, 28px);
   border-top: 2px solid var(--navy);
+}
+.jr-page .jr-tech-icon {
+  position: relative;
+  display: inline-block;
+  margin: 0 0 18px;
+}
+.jr-page .jr-tech-icon::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('https://thevenkateshwarschool.com/wp-content/uploads/2026/12/icon-bg-circle.svg') center/contain
+    no-repeat;
+  scale: 0;
+  transition: scale 0.35s ease;
+  z-index: 0;
+}
+.jr-page .jr-tech-icon svg {
+  position: relative;
+  display: block;
+  width: 32px;
+  height: 32px;
+  z-index: 1;
 }
 .jr-page .jr-teach-list img {
   display: block;
@@ -762,33 +789,33 @@ body #main {
     justify-self: start;
   }
 
-  /* side me sirf 1 card: bilkul center */
-  .jr-page .jr-gr-grid > :nth-child(1 of .jr-gr-l):nth-last-child(1 of .jr-gr-l),
-  .jr-page .jr-gr-grid > :nth-child(1 of .jr-gr-r):nth-last-child(1 of .jr-gr-r) {
+  /* side me 1 card: center */
+  .jr-page .jr-l1 > .jr-gr-l,
+  .jr-page .jr-r1 > .jr-gr-r {
     grid-row: 1 / span 6;
   }
 
   /* side me 2 card */
-  .jr-page .jr-gr-grid > :nth-child(1 of .jr-gr-l):nth-last-child(2 of .jr-gr-l),
-  .jr-page .jr-gr-grid > :nth-child(1 of .jr-gr-r):nth-last-child(2 of .jr-gr-r) {
+  .jr-page .jr-l2 > .jr-gr-l.jr-gr-a,
+  .jr-page .jr-r2 > .jr-gr-r.jr-gr-a {
     grid-row: 2 / span 2;
   }
-  .jr-page .jr-gr-grid > :nth-child(2 of .jr-gr-l):nth-last-child(1 of .jr-gr-l),
-  .jr-page .jr-gr-grid > :nth-child(2 of .jr-gr-r):nth-last-child(1 of .jr-gr-r) {
+  .jr-page .jr-l2 > .jr-gr-l.jr-gr-b,
+  .jr-page .jr-r2 > .jr-gr-r.jr-gr-b {
     grid-row: 4 / span 2;
   }
 
   /* side me 3 card */
-  .jr-page .jr-gr-grid > :nth-child(1 of .jr-gr-l):nth-last-child(3 of .jr-gr-l),
-  .jr-page .jr-gr-grid > :nth-child(1 of .jr-gr-r):nth-last-child(3 of .jr-gr-r) {
+  .jr-page .jr-l3 > .jr-gr-l.jr-gr-a,
+  .jr-page .jr-r3 > .jr-gr-r.jr-gr-a {
     grid-row: 1 / span 2;
   }
-  .jr-page .jr-gr-grid > :nth-child(2 of .jr-gr-l):nth-last-child(2 of .jr-gr-l),
-  .jr-page .jr-gr-grid > :nth-child(2 of .jr-gr-r):nth-last-child(2 of .jr-gr-r) {
+  .jr-page .jr-l3 > .jr-gr-l.jr-gr-b,
+  .jr-page .jr-r3 > .jr-gr-r.jr-gr-b {
     grid-row: 3 / span 2;
   }
-  .jr-page .jr-gr-grid > :nth-child(3 of .jr-gr-l):nth-last-child(1 of .jr-gr-l),
-  .jr-page .jr-gr-grid > :nth-child(3 of .jr-gr-r):nth-last-child(1 of .jr-gr-r) {
+  .jr-page .jr-l3 > .jr-gr-l.jr-gr-c,
+  .jr-page .jr-r3 > .jr-gr-r.jr-gr-c {
     grid-row: 5 / span 2;
   }
 }
@@ -856,6 +883,10 @@ body #main {
   }
   .jr-page .jr-teach-list {
     gap: 28px 18px;
+  }
+  .jr-page .jr-tech-icon svg {
+    width: 28px;
+    height: 28px;
   }
   .jr-page .jr-teach-list img {
     width: 36px;
@@ -1303,8 +1334,13 @@ body #main {
   }
   .jr-gr-item:hover .jr-gr-icon {
     scale: 1.1;
-    background: var(--yellow);
-    box-shadow: 0 0 0 10px rgba(255, 212, 71, 0.28);
+    background: #081349;
+  }
+  .jr-gr-item:hover .jr-gr-icon svg {
+    stroke: #ffd447;
+  }
+  .jr-gr-item:hover .jr-gr-icon svg path {
+    stroke: #ffd447 !important;
   }
 
   .jr-page .jr-teach-list li {
@@ -1313,28 +1349,33 @@ body #main {
   .jr-page .jr-teach-list li::before {
     content: '';
     position: absolute;
-    left: 0;
+    left: 0px;
     top: -2px;
     width: 0;
-    height: 3px;
-    background: var(--yellow);
+    height: 4px;
+    background: #081349;
     transition: width 0.45s ease;
   }
   .jr-page .jr-teach-list li:hover::before {
     width: 100%;
+  }
+  .jr-page .jr-teach-list li:hover .jr-tech-icon::before {
+    scale: 1.5;
   }
   .jr-page .jr-teach-list li:hover img {
     translate: 0 -6px;
   }
 
   .jr-page .accordion-item {
-    transition:
-      translate 0.3s ease,
-      box-shadow 0.3s ease;
+    transition: all 0.2s ease-in-out;
   }
-  .jr-page .accordion-item:hover {
-    translate: 6px 0;
-    box-shadow: 0 10px 24px rgba(8, 19, 73, 0.12);
+  .jr-page .accordion-item:hover:not(:has(.accordion-button:not(.collapsed))) {
+    background: #fff4cc;
+    border-left: 4px solid #081349;
+  }
+
+  .jr-page .accordion-item:hover:not(:has(.accordion-button:not(.collapsed))) .accordion-button::after {
+    background: #ffd447;
   }
   .jr-page .jr-btn:hover {
     box-shadow: 0 12px 26px rgba(8, 19, 73, 0.25);

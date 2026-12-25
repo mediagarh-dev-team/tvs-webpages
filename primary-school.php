@@ -1,6 +1,6 @@
 <?php
 /*
-Template Name: TVS Junior Page
+Template Name: TVS Primary Page
 */
 add_action( 'wp_enqueue_scripts', function () {
     $uri = get_stylesheet_directory_uri() . '/assets';
@@ -218,10 +218,10 @@ get_header();
         <div class="container-fluid jr-container">
           <div class="jr-teach-grid">
             <div class="jr-teach-intro">
-              <h2>Teaching Approach</h2>
+              <h2>Interactive Teaching Approach</h2>
               <p>
-                TVS stands up to its vision of being “a school that cares.” This care in our approach to teaching is
-                what drives the holistic development of students in junior classes in Gurgaon.
+                The teachers at our CBSE primary school in Gurgaon work with an interactive teaching approach that makes
+                learning meaningful as well as memorable for children of all ages.
               </p>
             </div>
 
@@ -241,29 +241,29 @@ get_header();
                 src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/arrow-img.webp"
                 alt=""
               />
-              <p class="jr-teach-quote">“a school<br />that cares.”</p>
+              <p class="jr-teach-quote">“meaningful as well as memorable.”</p>
             </div>
 
             <ul class="jr-teach-list">
               <li>
                 <img src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/compass.webp" alt="" />
-                <h3>Personalized Guidance</h3>
-                <p>Guidance at every stage of growth.</p>
+                <h3>Experiential Learning</h3>
+                <p>Concepts are taught with their practical applications.</p>
               </li>
               <li>
-                <img src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/sprout.webp" alt="" />
-                <h3>Building Creativity</h3>
-                <p>Learning creatively by doing everything one can imagine.</p>
+                <img src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/Group-1-1.webp" alt="" />
+                <h3>Interactive Classrooms</h3>
+                <p>Discussions and storytelling make students more active.</p>
+              </li>
+              <li>
+                <img src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/doodle_person.webp" alt="" />
+                <h3>Individual Attention</h3>
+                <p>Learning abilities and challenges of every child are recognized and addressed.</p>
               </li>
               <li>
                 <img src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/check.webp" alt="" />
-                <h3>Assessments</h3>
-                <p>Regular assessments to test their learning.</p>
-              </li>
-              <li>
-                <img src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/sprout.webp" alt="" />
-                <h3>Life Skills</h3>
-                <p>Focus on good habits, ethics, and discipline.</p>
+                <h3>Continuous Assessment</h3>
+                <p>Academics are tested through regular oral and written tests.</p>
               </li>
             </ul>
           </div>
@@ -282,14 +282,14 @@ get_header();
             alt=""
           />
           <h2>
-            Give Your Child the Best Start<br />
-            to Education
+            Give Your Child the Foundation <br />
+            to Excellence
           </h2>
           <p>
-            Visit The Venkateshwar School for your child’s admission and witness everything that gives the perfect
-            foundation for their academics.
+            Give your child an environment where learning inspires confidence and opens doors to greater possibilities.
+            Enroll them at The Venkateshwar School, the best school for primary education in Gurgaon!
           </p>
-          <a class="jr-btn" href="/contact">Enroll Now</a>
+          <a class="jr-btn" href="/contact">Register for Admission</a>
         </div>
         <div class="jr-cta2-photo">
           <img
@@ -314,7 +314,7 @@ get_header();
               </h2>
               <img
                 class="jr-faq-photo"
-                src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/classroom-img.webp"
+                src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/primary-faq.webp"
                 alt="Students in a classroom"
               />
             </div>
@@ -330,13 +330,13 @@ get_header();
                     aria-expanded="true"
                     aria-controls="jrFaq1"
                   >
-                    How do you keep my child safe at school?
+                    How does the school make learning interesting for students?
                   </button>
                 </h3>
                 <div id="jrFaq1" class="accordion-collapse collapse show" data-bs-parent="#jrFaqList">
                   <div class="accordion-body">
-                    We prioritize the safety of children, and for that, we offer a campus with complete CCTV
-                    surveillance, trustworthy faculty, and a strict visitor policy.
+                    Our faculty makes learning interesting for students by giving them exposure to interactive classroom
+                    activities, storytelling, and projects.
                   </div>
                 </div>
               </div>
@@ -350,13 +350,13 @@ get_header();
                     aria-expanded="false"
                     aria-controls="jrFaq2"
                   >
-                    Can I visit the campus before admission?
+                    What co-curricular activities are available for primary school students?
                   </button>
                 </h3>
                 <div id="jrFaq2" class="accordion-collapse collapse" data-bs-parent="#jrFaqList">
                   <div class="accordion-body">
-                    Yes, parents and guardians are allowed to visit The Venkateshwar School campus before their child’s
-                    admission.
+                    Students at our school can participate in numerous co-curricular activities such as music, dance,
+                    theatre, art, craft, sports, etc.
                   </div>
                 </div>
               </div>
@@ -370,11 +370,14 @@ get_header();
                     aria-expanded="false"
                     aria-controls="jrFaq3"
                   >
-                    Does the school offer transport facilities?
+                    How does the school monitor the academic progress of students?
                   </button>
                 </h3>
                 <div id="jrFaq3" class="accordion-collapse collapse" data-bs-parent="#jrFaqList">
-                  <div class="accordion-body">Yes, we do offer transportation facilities for all students.</div>
+                  <div class="accordion-body">
+                    Students’ progress is monitored through continuous assessments and classroom participation.
+                    Appropriate feedback is given to them and their parents based on this evaluation.
+                  </div>
                 </div>
               </div>
               <div class="accordion-item">
@@ -387,13 +390,13 @@ get_header();
                     aria-expanded="false"
                     aria-controls="jrFaq4"
                   >
-                    How to take admission at The Venkateshwar School?
+                    Does the school encourage independent learning?
                   </button>
                 </h3>
                 <div id="jrFaq4" class="accordion-collapse collapse" data-bs-parent="#jrFaqList">
                   <div class="accordion-body">
-                    You can contact the school administration, visit the campus, or fill out the registration form
-                    online to take admission at our school.
+                    Yes, we encourage independent learning for all students by encouraging them to ask questions,
+                    participate in classroom discussions, complete assignments, and explore concepts practically.
                   </div>
                 </div>
               </div>
@@ -407,13 +410,13 @@ get_header();
                     aria-expanded="false"
                     aria-controls="jrFaq5"
                   >
-                    How do you handle a child who is unwell?
+                    Does the school focus on the overall development of children?
                   </button>
                 </h3>
                 <div id="jrFaq5" class="accordion-collapse collapse" data-bs-parent="#jrFaqList">
                   <div class="accordion-body">
-                    An infirmary and trained medical professionals are always available at our school to take care of
-                    children who are unwell.
+                    The school balances academic learning with sports and creative activities for the overall
+                    development of children
                   </div>
                 </div>
               </div>
@@ -421,6 +424,6 @@ get_header();
           </div>
         </div>
       </section>
-    </div>
+</div>
 
 <?php get_footer(); ?>

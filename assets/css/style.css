@@ -1,9 +1,9 @@
 /* Avada wrapper reset */
-body.page-template-page-tvs-junior #main {
+body #main {
   padding: 0;
 }
-body.page-template-page-tvs-junior #main > .fusion-row {
-  max-width: 100%;
+#main > .fusion-row {
+  max-width: 100% !important;
 }
 
 #main {

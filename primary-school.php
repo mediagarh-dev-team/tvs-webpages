@@ -17,7 +17,7 @@ add_action( 'wp_enqueue_scripts', function () {
 get_header();
 ?>
 
-<div class="jr-page">
+ <div class="jr-page">
       <section class="jr-hero">
         <div class="container-fluid jr-container">
           <div class="row align-items-center">
@@ -26,14 +26,13 @@ get_header();
                 <ul class="jr-crumb">
                   <li><a href="/">Home</a></li>
                   <li><a href="/academics">Academics</a></li>
-                  <li aria-current="page">Junior School</li>
+                  <li aria-current="page">Primary School</li>
                 </ul>
               </nav>
-              <p class="jr-sub">Junior School (Nursery to UKG)</p>
-              <h1>Where every<br />child’s<br />growth begins</h1>
-              <a class="jr-btn" href="/contact">Enroll Now</a>
+              <p class="jr-sub">Primary School (Classes I to V)</p>
+              <h1>Building strong<br />foundations for a<br />brighter tomorrow</h1>
+              <a class="jr-btn" href="/contact">Register for Admission</a>
             </div>
-
             <div class="col-12 jr-hero-media">
               <div class="jr-gallery">
                 <img
@@ -49,11 +48,11 @@ get_header();
                 <picture>
                   <source
                     media="(max-width: 575px)"
-                    srcset="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/junior-hero-img.webp"
+                    srcset="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/primary-banner-img.webp"
                   />
                   <img
                     class="jr-group"
-                    src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/junior-hero-img.webp"
+                    src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/primary-banner-img.webp"
                     alt="Junior School classroom, children and quiz time"
                   />
                 </picture>
@@ -66,10 +65,10 @@ get_header();
         <div class="container-fluid jr-container">
           <div class="jr-ex-head">
             <img src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/suraj-img.webp" alt="" />
-            <h2>Learning Through Exploration</h2>
+            <h2>Everyday Learning Objectives</h2>
             <p>
-              Holistic development happens best when you take steps at the earliest stage of a child’s learning at a
-              junior school in Gurgaon.
+              We at The Venkateshwar School, the best primary school in Gurgaon, put our focus on nurturing young minds
+              by balancing theoretical learning with physical and social skills development.
             </p>
           </div>
 
@@ -79,15 +78,17 @@ get_header();
                 <div class="jr-ex-half jr-ex-text">
                   <img
                     class="jr-ex-small"
-                    src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/blocks.webp"
+                    src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/primary-book-img.webp"
                     alt=""
                   />
-                  <h3>Learning Through Play</h3>
-                  <p>Making discovery and exploration enjoyable through games and activities.</p>
+                  <h3>Academic Growth</h3>
+                  <p>
+                    Building the perfect foundation in languages, mathematics, science, computer education, and science.
+                  </p>
                 </div>
                 <div class="jr-ex-half jr-ex-photo">
                   <img
-                    src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/exploration-img-1.webp"
+                    src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/primary-learning-img-1.webp"
                     alt="Learning toys on a blue table"
                   />
                 </div>
@@ -96,14 +97,17 @@ get_header();
             <div class="col-12 col-sm-6 col-xl-3">
               <article class="jr-ex-card jr-ex-up">
                 <div class="jr-ex-half jr-ex-yellow">
-                  <img src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/book.webp" alt="" />
+                  <img
+                    src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/primary-chat-img.webp"
+                    alt=""
+                  />
                 </div>
                 <div class="jr-ex-half jr-ex-text">
-                  <h3>
-                    Academics Made<br />
-                    Interesting
-                  </h3>
-                  <p>Introducing basic concepts through creative and interactive learning.</p>
+                  <h3>Communication & Collaboration</h3>
+                  <p>
+                    Developing confidence, teamwork, and interpersonal skills that help children at every stage of their
+                    lives.
+                  </p>
                 </div>
               </article>
             </div>
@@ -112,18 +116,18 @@ get_header();
                 <div class="jr-ex-half jr-ex-text">
                   <img
                     class="jr-ex-small"
-                    src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/abc.webp"
+                    src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/primary-ball-img.webp"
                     alt=""
                   />
-                  <h3>
-                    Language &amp; Numeracy<br />
-                    Readiness
-                  </h3>
-                  <p>Building early communication, reading, counting, and number recognition skills.</p>
+                  <h3>Physical Fitness</h3>
+                  <p>
+                    Making them accustomed to an active lifestyle filled with discipline, coordination, and resilience
+                    through indoor and outdoor sports.
+                  </p>
                 </div>
                 <div class="jr-ex-half jr-ex-photo">
                   <img
-                    src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/exploration-img-2.webp"
+                    src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/primary-learning-img-2.webp"
                     alt="Activity books and blocks on a red table"
                   />
                 </div>
@@ -132,14 +136,14 @@ get_header();
             <div class="col-12 col-sm-6 col-xl-3">
               <article class="jr-ex-card jr-ex-up">
                 <div class="jr-ex-half jr-ex-yellow">
-                  <img src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/Group.webp" alt="" />
+                  <img
+                    src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/primary-heart-img.webp"
+                    alt=""
+                  />
                 </div>
                 <div class="jr-ex-half jr-ex-text">
-                  <h3>
-                    Individual Attention<br />
-                    to All
-                  </h3>
-                  <p>Supporting each child’s unique learning pace and abilities.</p>
+                  <h3>Social Development</h3>
+                  <p>Building empathy, respect, independence, leadership, and a sense of responsibility.</p>
                 </div>
               </article>
             </div>
@@ -157,27 +161,26 @@ get_header();
           src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/globe-img.webp"
           alt=""
         />
-
         <div class="container-fluid jr-container">
           <div class="jr-gr-head">
             <h2>
               <span
-                >World of <br class="jr-gr-br" />Early Growth<img
+                >Core Subjects <br class="jr-gr-br" /><img
                   src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/heading-img.webp"
                   alt=""
               /></span>
             </h2>
             <p>
-              Children aged 3 to 5 years need to focus not only on academics but also on practical activities and
-              connection with others of their age. The following is what our CBSE curriculum at the best junior school
-              in Gurgaon offers to them.
+              Our primary classes in Gurgaon for students in Classes 1 to 5 follow a CBSE curriculum that supports
+              conceptual understanding, practical application of those concepts, and necessary skill development,
+              alongside general knowledge and current affairs.
             </p>
           </div>
 
           <div class="jr-gr-grid">
             <div class="jr-gr-photo">
               <img
-                src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/center-girl-img.webp"
+                src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/primary-center-img.webp"
                 alt="A Junior School girl roller skating"
               />
             </div>
@@ -186,8 +189,8 @@ get_header();
                 ><img src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/ball.webp" alt=""
               /></span>
               <div>
-                <h3>Physical Growth</h3>
-                <p>Necessary motor skills are cultivated through regular physical activities.</p>
+                <h3>Languages</h3>
+                <p>Vocabulary, grammar, reading, writing, and communication in English and Hindi.</p>
               </div>
             </div>
             <div class="jr-gr-item jr-gr-r jr-gr-a">
@@ -195,32 +198,17 @@ get_header();
                 ><img src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/Group-1-1.webp" alt=""
               /></span>
               <div>
-                <h3>
-                  Language and<br />
-                  Communication
-                </h3>
-                <p>Every student learns the power of expressing themselves and doing so in a proper manner.</p>
+                <h3>Mathematics</h3>
+                <p>Calculation, patterns, geometry, fractions, mensuration, data, and graphs.</p>
               </div>
             </div>
             <div class="jr-gr-item jr-gr-l jr-gr-b">
               <span class="jr-gr-icon"
-                ><img src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/Group-2.webp" alt=""
+                ><img src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/Group-1-1.webp" alt=""
               /></span>
               <div>
-                <h3>
-                  Writing, Art,<br />
-                  Numbers, and More
-                </h3>
-                <p>Every aspect of academics, including numbers, shapes, literature, writing, and more, is explored.</p>
-              </div>
-            </div>
-            <div class="jr-gr-item jr-gr-r jr-gr-b">
-              <span class="jr-gr-icon"
-                ><img src="https://thevenkateshwarschool.com/wp-content/uploads/2026/12/Group-1.webp" alt=""
-              /></span>
-              <div>
-                <h3>Social &amp; Emotional Growth</h3>
-                <p>Encouraging empathy, cooperation, respect, and positive relationships.</p>
+                <h3>Environmental Studies (EVS)</h3>
+                <p>Nature, surroundings, communities, earth, plants, animals, etc.</p>
               </div>
             </div>
           </div>
@@ -433,6 +421,6 @@ get_header();
           </div>
         </div>
       </section>
-</div>
+    </div>
 
 <?php get_footer(); ?>
